@@ -252,3 +252,26 @@ We sincerely thank the open-sourcing of these works where our code is based on:
 This code is distributed under an [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en).
 
 Note that our code depends on other libraries, including CLIP, SMPL, SMPL-X, PyTorch3D, and uses datasets that each have their own respective licenses that must also be followed.
+
+
+# 🤗  Statement
+<details>
+<summary>details</summary>
+
+During this research, we did not use Git for code version control, nor did we establish a complete system for managing model weights, experimental data, and experimental records. As a result, the correspondence among code, model weights, and experimental results from different stages became confused, which in turn affected the compilation and summarization of some tables during the writing of the paper.
+
+We identified these issues during a later internal review and promptly reported them to the corresponding author. It should be noted that the relevant numerical values reported in the paper all come from experiments that were actually conducted. However, because we did not properly preserve and manage model weights from different stages together with their corresponding experimental records, we are now unable to accurately trace some of the reported experimental numbers to the specific model weights that produced them. We sincerely apologize for our oversights in research process management, experimental record-keeping, and result organization, and for the difficulties these oversights have caused for experimental reproduction and result verification.
+
+We would like to express our special thanks to the authors of the [ReMoMask2](https://github.com/AIGeeksGroup/ReMoMask-2) project. Building on the original work, they carried out reproduction of the relevant experiments, and in the process identified, investigated, and fixed several issues in the code, providing important support for further improving this work.
+
+The authors of the [ReMoMask2](https://github.com/AIGeeksGroup/ReMoMask-2) project endorse the results obtained in this reproduction. It should be noted that this endorsement is limited to the experiments covered by the present reproduction. Because early experimental records and model weights were incompletely preserved, we remain unable to accurately trace the model weights corresponding to some of the numerical values in the original paper.
+
+We are deeply grateful to the authors of the [ReMoMask2](https://github.com/AIGeeksGroup/ReMoMask-2) project for the time and effort they devoted to experimental reproduction, code correction, and the improvement of this work. Without their rigorous and meticulous reproduction work, and their thorough investigation of the related issues, this work would have been difficult to bring to its current state of completeness.
+
+For further information on the specific procedures, experimental settings, code corrections, and related results of this reproduction, interested parties may contact the authors of the [ReMoMask2](https://github.com/AIGeeksGroup/ReMoMask-2) project. We are also willing to take responsibility for explaining issues in the original paper concerning experimental records and the reporting of results.
+
+Finally, we again express our sincere gratitude to the authors of the [ReMoMask2](https://github.com/AIGeeksGroup/ReMoMask-2) project for their important contributions to this work. We will take this as a lesson and, in future research, further standardize code version control, the archiving of model weights, and experimental record-keeping, so as to ensure the traceability and reproducibility of research results.
+
+</details>
+
+
